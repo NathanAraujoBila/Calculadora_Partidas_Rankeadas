@@ -36,10 +36,5 @@ até 10	Ferro
 91 – 100	Lendário
 101+	Imortal
 
-## 📚 Aprendizados
+## Obrigado por visitar!
 
-✔ Uso de funções
-✔ Estruturas condicionais
-✔ Operadores matemáticos
-✔ Organização lógica
-✔ Simulação de sistemas reais de jogos
